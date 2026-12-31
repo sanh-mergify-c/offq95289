@@ -1,0 +1,6 @@
+commands_restrictions:
+  queue:
+    conditions:
+      - sender = @opar95289
+queue_rules:
+  - name: default
